@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000f29" />
+    <meta name="description"
+        content="Portfólio de Roberto Vicente da Silva, desenvolvedor full-stack especializado em criar soluções digitais modernas, rápidas e orientadas a resultado." />
+    <meta name="keywords"
+        content="portfólio, desenvolvedor full stack, React, TypeScript, Node.js, HTML, CSS, JavaScript, SEO, performance, projetos" />
+    <meta name="author" content="Roberto Vicente da Silva" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Roberto Vicente da Silva | Desenvolvedor Full Stack" />
+    <meta property="og:description"
+        content="Portfólio profissional com projetos, estudos de caso, habilidades e contato para oportunidades de desenvolvimento web." />
+    <meta property="og:image" content="assets/images/foto-pessoal.jpeg" />
+    <meta property="og:image:alt" content="Foto de Roberto Vicente da Silva" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="./index.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Roberto Vicente da Silva | Desenvolvedor Full Stack" />
+    <meta name="twitter:description"
+        content="Portfólio acadêmico convertido para HTML, CSS e JavaScript puro, com foco em conteúdo, SEO e responsividade." />
+    <meta name="twitter:image" content="assets/images/foto-pessoal.jpeg" />
+    <title>Roberto Vicente da Silva | Desenvolvedor Full Stack</title>
+    <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <a class="skip-link" href="#inicio">Pular para o conteúdo principal</a>
+
+    <canvas id="matrix-canvas" aria-hidden="true"></canvas>
+    <div class="page-noise" aria-hidden="true"></div>
+
+    <header class="site-header" id="topo">
+        <div class="container header-inner">
+            <a class="brand" href="#inicio" aria-label="Ir para o início">
+                RVS<span>.</span>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Navegação principal">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#blog">Blog</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <button class="menu-button" type="button" aria-label="Abrir menu" aria-controls="mobile-navigation"
+                aria-expanded="false" data-menu-button>
+                <span class="menu-button__icon menu-button__icon--open">☰</span>
+                <span class="menu-button__icon menu-button__icon--close">✕</span>
+            </button>
+        </div>
+
+        <nav class="mobile-nav" id="mobile-navigation" aria-label="Navegação mobile" hidden>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#blog">Blog</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section class="hero section" id="inicio">
+            <div class="container hero-grid reveal" data-reveal>
+                <div class="hero-copy">
+                    <p class="eyebrow">Desenvolvedor Full Stack</p>
+                    <h1>
+                        Olá, eu sou <span class="accent-text">Roberto Vicente da Silva</span>
+                    </h1>
+                    <p class="hero-lead">
+                        Transformo ideias em soluções digitais inovadoras. Especializado em criar experiências web
+                        modernas e eficientes, com foco em performance, conversão e clareza.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="button button--primary" href="#projetos">Ver Projetos <span
+                                aria-hidden="true">→</span></a>
+                        <a class="button button--secondary" href="#contato">Entre em Contato</a>
+                    </div>
+
+                    <ul class="hero-tags" aria-label="Resumo profissional">
+                        <li>5+ anos no mercado imobiliário</li>
+                        <li>15+ projetos desenvolvidos</li>
+                        <li>20+ tecnologias no repertório</li>
+                    </ul>
+                </div>
+
+                <figure class="hero-media">
+                    <picture>
+                        <source srcset="assets/images/foto-pessoal.webp" type="image/webp" />
+                        <img src="assets/images/foto-pessoal.jpeg" alt="Foto de Roberto Vicente da Silva" width="480"
+                            height="480" loading="eager" decoding="async" />
+                    </picture>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section section--dark" id="sobre">
+            <div class="container reveal" data-reveal>
+                <header class="section-header">
+                    <p class="eyebrow">Sobre Mim</p>
+                    <h2>Experiência comercial, visão técnica e foco em resultado</h2>
+                    <p class="section-lead">
+                        Preservo aqui toda a trajetória profissional e os valores que definem minha atuação, do mercado
+                        imobiliário à criação de produtos digitais.
+                    </p>
+                </header>
+
+                <div class="stats-grid" aria-label="Indicadores profissionais">
+                    <article class="stat-item">
+                        <strong>5+</strong>
+                        <span>Anos de Experiência</span>
+                        <small>Mercado Imobiliário</small>
+                    </article>
+                    <article class="stat-item">
+                        <strong>15+</strong>
+                        <span>Projetos Desenvolvidos</span>
+                        <small>Web & Mobile</small>
+                    </article>
+                    <article class="stat-item">
+                        <strong>20+</strong>
+                        <span>Tecnologias</span>
+                        <small>Frontend & Backend</small>
+                    </article>
+                    <article class="stat-item">
+                        <strong>100%</strong>
+                        <span>Clientes Satisfeitos</span>
+                        <small>Taxa de Satisfação</small>
+                    </article>
+                </div>
+
+                <div class="story-panel">
+                    <h3>Minha História</h3>
+                    <p>
+                        Minha jornada no desenvolvimento começou de um lugar inusitado: o mercado imobiliário. Durante 5
+                        anos como corretor, percebi que a tecnologia não era apenas uma ferramenta, mas a chave para
+                        transformar negócios. Essa percepção mudou minha vida.
+                    </p>
+                    <p>
+                        Enquanto gerenciava tráfego pago e otimizava funis de vendas, me apaixonei pelo processo de
+                        criar soluções que realmente funcionam. Não bastava ter um site bonito, ele precisava converter,
+                        performar e gerar resultados. Foi aí que decidi construir essas soluções com minhas próprias
+                        mãos.
+                    </p>
+                    <p>
+                        Hoje, como desenvolvedor full-stack, trago uma combinação única: entendo de código e entendo de
+                        negócios. Sei que por trás de cada projeto existe um objetivo comercial, uma métrica a atingir e
+                        um problema real a resolver.
+                    </p>
+                    <p>
+                        Meu diferencial é simples: não desenvolvo apenas sistemas, desenvolvo soluções que impactam o
+                        resultado final. Cada linha de código é pensada para performance, cada recurso é validado pelo
+                        ROI e cada projeto é tratado como se fosse meu próprio negócio.
+                    </p>
+                </div>
+
+                <div class="timeline-section">
+                    <h3>Minha Jornada</h3>
+                    <div class="timeline">
+                        <article class="timeline-item">
+                            <div class="timeline-marker" aria-hidden="true">01</div>
+                            <div class="timeline-content">
+                                <p class="timeline-date">2019-2024</p>
+                                <h4>Corretor de Imóveis</h4>
+                                <p>Expertise em vendas, negociação e relacionamento com clientes.</p>
+                                <ul>
+                                    <li>Gestão de tráfego pago desde 2020</li>
+                                    <li>Especialização em geração de leads</li>
+                                    <li>Conhecimento profundo em métricas de conversão</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <article class="timeline-item">
+                            <div class="timeline-marker" aria-hidden="true">02</div>
+                            <div class="timeline-content">
+                                <p class="timeline-date">2023</p>
+                                <h4>Transição para Tech</h4>
+                                <p>Decisão de unir paixão por tecnologia com experiência comercial.</p>
+                                <ul>
+                                    <li>Início dos estudos em desenvolvimento</li>
+                                    <li>Primeiros projetos pessoais</li>
+                                    <li>Descoberta da combinação perfeita: código + negócios</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <article class="timeline-item">
+                            <div class="timeline-marker" aria-hidden="true">03</div>
+                            <div class="timeline-content">
+                                <p class="timeline-date">2024</p>
+                                <h4>Desenvolvedor Full-Stack</h4>
+                                <p>Cursando Análise e Desenvolvimento de Sistemas.</p>
+                                <ul>
+                                    <li>Especialização em React e Node.js</li>
+                                    <li>Foco em performance e SEO</li>
+                                    <li>Projetos comerciais com resultados mensuráveis</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <article class="timeline-item">
+                            <div class="timeline-marker" aria-hidden="true">04</div>
+                            <div class="timeline-content">
+                                <p class="timeline-date">2025-2026</p>
+                                <h4>Crescimento e Novos Desafios</h4>
+                                <p>Buscando oportunidades para crescer e contribuir.</p>
+                                <ul>
+                                    <li>Portfolio profissional com case studies</li>
+                                    <li>Especialização em conversão e performance</li>
+                                    <li>Pronto para novos desafios em equipes ágeis</li>
+                                </ul>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="values-section">
+                    <h3>Meus Valores</h3>
+                    <div class="card-grid card-grid--two">
+                        <article class="value-card">
+                            <h4>Performance</h4>
+                            <p>Código otimizado, sites rápidos e usuários felizes. PageSpeed não é vaidade, é
+                                necessidade.</p>
+                        </article>
+                        <article class="value-card">
+                            <h4>Resultados</h4>
+                            <p>Métricas importam. Cada linha de código deve contribuir para o sucesso do negócio.</p>
+                        </article>
+                        <article class="value-card">
+                            <h4>Colaboração</h4>
+                            <p>Trabalho em equipe, comunicação clara e vontade de aprender com os melhores.</p>
+                        </article>
+                        <article class="value-card">
+                            <h4>Aprendizado</h4>
+                            <p>Tecnologia evolui rápido. Eu também. Sempre estudando, sempre crescendo.</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="difference-panel">
+                    <h3>O Que Me Torna Único</h3>
+                    <div class="difference-grid">
+                        <div>
+                            <h4>Visão Dupla: Comercial + Técnica</h4>
+                            <ul>
+                                <li>5 anos de experiência em vendas e negociação</li>
+                                <li>Entendo de métricas, conversão e ROI</li>
+                                <li>Traduzo necessidades de negócio em código</li>
+                                <li>Foco em resultados mensuráveis</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Especialização Imobiliária</h4>
+                            <ul>
+                                <li>Conhecimento profundo do mercado imobiliário</li>
+                                <li>Entendo as dores e necessidades do setor</li>
+                                <li>Experiência em marketing digital para imóveis</li>
+                                <li>Soluções específicas que geram leads qualificados</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="interests-section">
+                    <h3>Além do Código</h3>
+                    <div class="card-grid card-grid--four">
+                        <article class="interest-card">
+                            <p class="interest-emoji" aria-hidden="true">🎮</p>
+                            <h4>Gaming</h4>
+                            <p>World of Warcraft e F1 2025 nas horas vagas.</p>
+                        </article>
+                        <article class="interest-card">
+                            <p class="interest-emoji" aria-hidden="true">⛪</p>
+                            <h4>Fé</h4>
+                            <p>Missa aos domingos é tradição que não abrimos mão.</p>
+                        </article>
+                        <article class="interest-card">
+                            <p class="interest-emoji" aria-hidden="true">💙</p>
+                            <h4>Família</h4>
+                            <p>Fins de semana com minha esposa são sagrados.</p>
+                        </article>
+                        <article class="interest-card">
+                            <p class="interest-emoji" aria-hidden="true">👶</p>
+                            <h4>Futuro Papai</h4>
+                            <p>Prestes a me tornar pai. Bebê chegando em 2 meses.</p>
+                        </article>
+                    </div>
+                    <p class="highlight-note">
+                        <strong>2026 será especial:</strong> além de crescer como desenvolvedor, vou me tornar pai!
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="servicos">
+            <div class="container reveal" data-reveal>
+                <header class="section-header">
+                    <p class="eyebrow">Serviços</p>
+                    <h2>O que eu ofereço</h2>
+                    <p class="section-lead">
+                        Da ideia ao deploy, com foco em clareza, qualidade e soluções que podem ser mantidas e evoluídas
+                        com segurança.
+                    </p>
+                </header>
+
+                <div class="card-grid card-grid--five service-grid">
+                    <article class="service-card">
+                        <div class="service-index">01</div>
+                        <h3>Desenvolvimento Customizado</h3>
+                        <p>Sistemas web e aplicativos completos e responsivos, da prototipagem no Figma até o deploy.
+                        </p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-index">02</div>
+                        <h3>APIs e Integrações</h3>
+                        <p>Construção de APIs RESTful robustas e integração com serviços de terceiros para comunicação
+                            eficiente.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-index">03</div>
+                        <h3>Performance e Segurança</h3>
+                        <p>Implementação das melhores práticas para garantir que seus sistemas sejam rápidos, seguros e
+                            escaláveis.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-index">04</div>
+                        <h3>Consultoria em Arquitetura</h3>
+                        <p>Definição da melhor arquitetura para seu projeto, garantindo escalabilidade e
+                            manutenibilidade.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-index">05</div>
+                        <h3>Manutenção e Evolução</h3>
+                        <p>Melhorias, refatorações e novas funcionalidades em sistemas existentes para garantir sua
+                            longevidade.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--dark" id="habilidades">
+            <div class="container reveal" data-reveal>
+                <header class="section-header">
+                    <p class="eyebrow">Tecnologias</p>
+                    <h2>Habilidades e Tecnologias</h2>
+                    <p class="section-lead">
+                        Converter a renderização dinâmica em HTML estático não muda o que eu sei fazer. Apenas torna a
+                        demonstração mais direta.
+                    </p>
+                </header>
+
+                <div class="skills-stack">
+                    <article class="skill-group">
+                        <h3>Front-end</h3>
+                        <div class="icon-strip" aria-label="Tecnologias de front-end">
+                            <img src="assets/icons/html.svg" alt="HTML" loading="lazy" />
+                            <img src="assets/icons/css.svg" alt="CSS" loading="lazy" />
+                            <img src="assets/icons/javascript.svg" alt="JavaScript" loading="lazy" />
+                            <img src="assets/icons/react.svg" alt="React" loading="lazy" />
+                            <img src="assets/icons/ts.svg" alt="TypeScript" loading="lazy" />
+                            <img src="assets/icons/sass.svg" alt="Sass" loading="lazy" />
+                            <img src="assets/icons/tailwind.svg" alt="Tailwind CSS" loading="lazy" />
+                            <img src="assets/icons/ts.svg" alt="TypeScript" loading="lazy" />
+                        </div>
+                    </article>
+
+                    <article class="skill-group">
+                        <h3>Back-end</h3>
+                        <div class="icon-strip" aria-label="Tecnologias de back-end">
+                            <img src="assets/icons/php.svg" alt="PHP" loading="lazy" />
+                            <img src="assets/icons/mysql.svg" alt="MySQL" loading="lazy" />
+                            <img src="assets/icons/postgres.svg" alt="PostgreSQL" loading="lazy" />
+                            <img src="assets/icons/nodejs.svg" alt="Node.js" loading="lazy" />
+                            <img src="assets/icons/express.svg" alt="Express" loading="lazy" />
+                            <img src="assets/icons/laravel.svg" alt="Laravel" loading="lazy" />
+                            <img src="assets/icons/supabase.svg" alt="Supabase" loading="lazy" />
+                            <img src="assets/icons/python.svg" alt="Python" loading="lazy" />
+                            <img src="assets/icons/typescript.svg" alt="TypeScript" loading="lazy" />
+                        </div>
+                    </article>
+
+                    <article class="skill-group">
+                        <h3>Outras Ferramentas</h3>
+                        <div class="icon-strip" aria-label="Ferramentas e plataformas">
+                            <img src="assets/icons/git.svg" alt="Git" loading="lazy" />
+                            <img src="assets/icons/figma.svg" alt="Figma" loading="lazy" />
+                            <img src="assets/icons/vercel.svg" alt="Vercel" loading="lazy" />
+                            <img src="assets/icons/docker.svg" alt="Docker" loading="lazy" />
+                            <img src="assets/icons/aws.svg" alt="AWS" loading="lazy" />
+                            <img src="assets/icons/github.svg" alt="GitHub" loading="lazy" />
+                            <img src="assets/icons/vite.svg" alt="Vite" loading="lazy" />
+                            <img src="assets/icons/css.svg" alt="CSS" loading="lazy" />
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projetos">
+            <div class="container reveal" data-reveal>
+                <header class="section-header">
+                    <p class="eyebrow">Projetos</p>
+                    <h2>Meus Projetos</h2>
+                    <p class="section-lead">
+                        Mantive os mesmos projetos existentes no portfólio original, agora em uma apresentação estática,
+                        organizada e responsiva.
+                    </p>
+                </header>
+
+                <div class="project-group">
+                    <div class="section-subheader">
+                        <h3>Estudos de Caso Detalhados</h3>
+                    </div>
+
+                    <div class="card-grid card-grid--three">
+                        <article class="case-card">
+                            <div class="case-card__topline">
+                                <span>📚</span>
+                                <span class="case-card__meta">3 meses, projeto pessoal</span>
+                            </div>
+                            <h4>Portfolio Full-Stack Profissional</h4>
+                            <p>Plataforma completa de portfólio com admin dashboard e analytics.</p>
+                            <ul class="chip-list" aria-label="Tecnologias do projeto">
+                                <li>React + TypeScript</li>
+                                <li>Node.js + Express</li>
+                                <li>Prisma</li>
+                            </ul>
+                            <div class="case-card__actions">
+                                <a class="button button--small button--primary"
+                                    href="https://www.robertosilvadevfullstack.cloud/case-study/portfolio-full-stack"
+                                    target="_blank" rel="noopener noreferrer">Detalhes</a>
+                                <a class="button button--small button--secondary"
+                                    href="https://www.robertosilvadevfullstack.cloud" target="_blank"
+                                    rel="noopener noreferrer">Ver Projeto</a>
+                            </div>
+                        </article>
+
+                        <article class="case-card">
+                            <div class="case-card__topline">
+                                <span>📚</span>
+                                <span class="case-card__meta">4 meses, escritório jurídico</span>
+                            </div>
+                            <h4>Elilon Lopes Advogados - Plataforma Digital</h4>
+                            <p>Transformação digital completa para escritório de advocacia de alta performance.</p>
+                            <ul class="chip-list" aria-label="Tecnologias do projeto">
+                                <li>React + Vite</li>
+                                <li>Node.js + Express</li>
+                                <li>PostgreSQL</li>
+                            </ul>
+                            <div class="case-card__actions">
+                                <a class="button button--small button--primary"
+                                    href="https://www.robertosilvadevfullstack.cloud/case-study/elilon-lopes-advogados"
+                                    target="_blank" rel="noopener noreferrer">Detalhes</a>
+                                <a class="button button--small button--secondary"
+                                    href="https://elilonlopesadvogados.com.br/" target="_blank"
+                                    rel="noopener noreferrer">Ver Projeto</a>
+                            </div>
+                        </article>
+
+                        <article class="case-card">
+                            <div class="case-card__topline">
+                                <span>📚</span>
+                                <span class="case-card__meta">2 meses, coach de comunicação</span>
+                            </div>
+                            <h4>Site Janice Correia - Comunicação, Oratória e Performance</h4>
+                            <p>Plataforma profissional para coach de comunicação e oratória.</p>
+                            <ul class="chip-list" aria-label="Tecnologias do projeto">
+                                <li>React + TypeScript</li>
+                                <li>TailwindCSS</li>
+                                <li>Framer Motion</li>
+                            </ul>
+                            <div class="case-card__actions">
+                                <a class="button button--small button--primary"
+                                    href="https://www.robertosilvadevfullstack.cloud/case-study/janice-correia-comunicacao"
+                                    target="_blank" rel="noopener noreferrer">Detalhes</a>
+                                <a class="button button--small button--secondary"
+                                    href="https://www.janicecorreia.com.br/" target="_blank"
+                                    rel="noopener noreferrer">Ver Projeto</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="project-group">
+                    <div class="section-subheader">
+                        <h3>Outros Projetos</h3>
+                    </div>
+
+                    <div class="card-grid card-grid--three project-grid">
+                        <article class="project-card">
+                            <img src="assets/images/site-janice.jpeg" alt="Site Janice Correia" loading="lazy"
+                                decoding="async" />
+                            <div class="project-card__body">
+                                <h4>Site Janice Correia - Comunicação, Oratória e Performance ✨</h4>
+                                <p>- Design limpo e consistente com o branding, layout responsivo, performance otimizada
+                                    e SEO preparado.</p>
+                                <ul class="chip-list">
+                                    <li>React</li>
+                                    <li>Vite</li>
+                                    <li>TypeScript</li>
+                                    <li>Tailwind CSS</li>
+                                    <li>Express</li>
+                                    <li>PostgreSQL</li>
+                                </ul>
+                                <a class="button button--primary button--full" href="https://www.janicecorreia.com.br/"
+                                    target="_blank" rel="noopener noreferrer">Visitar Projeto</a>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <img src="assets/images/site-roberto.jpeg" alt="Loja Dev" loading="lazy" decoding="async" />
+                            <div class="project-card__body">
+                                <h4>Loja Dev - Sua Loja Virtual Completa!</h4>
+                                <p>Plataforma de e-commerce moderna e responsiva com catálogo de produtos, área
+                                    administrativa segura e carrinho integrado.</p>
+                                <ul class="chip-list">
+                                    <li>HTML</li>
+                                    <li>CSS</li>
+                                    <li>JavaScript</li>
+                                    <li>React</li>
+                                    <li>Node.js</li>
+                                    <li>MongoDB</li>
+                                </ul>
+                                <a class="button button--primary button--full"
+                                    href="https://loja-dev-hazel.vercel.app/index.html" target="_blank"
+                                    rel="noopener noreferrer">Visitar Projeto</a>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <img src="assets/images/site-roberto.jpeg" alt="Alura Play" loading="lazy"
+                                decoding="async" />
+                            <div class="project-card__body">
+                                <h4>Alura Play - Sua Plataforma de Vídeos</h4>
+                                <p>Plataforma de streaming moderna inspirada na Alura, com player integrado, busca e
+                                    categorização de conteúdos.</p>
+                                <ul class="chip-list">
+                                    <li>HTML</li>
+                                    <li>CSS</li>
+                                    <li>JavaScript</li>
+                                    <li>React</li>
+                                    <li>Node.js</li>
+                                </ul>
+                                <a class="button button--primary button--full"
+                                    href="https://alura-play-kappa-five.vercel.app/" target="_blank"
+                                    rel="noopener noreferrer">Visitar Projeto</a>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <img src="assets/images/site-roberto.jpeg" alt="Loja Meteora" loading="lazy"
+                                decoding="async" />
+                            <div class="project-card__body">
+                                <h4>Loja Meteora - E-commerce de Moda Moderno</h4>
+                                <p>Plataforma de e-commerce especializada em moda com catálogo por categorias, filtros
+                                    avançados e carrinho intuitivo.</p>
+                                <ul class="chip-list">
+                                    <li>HTML</li>
+                                    <li>CSS</li>
+                                    <li>JavaScript</li>
+                                    <li>React</li>
+                                    <li>Bootstrap</li>
+                                </ul>
+                                <a class="button button--primary button--full"
+                                    href="https://loja-meteora-bay.vercel.app/" target="_blank"
+                                    rel="noopener noreferrer">Visitar Projeto</a>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <img src="assets/images/site-roberto.jpeg" alt="SepphiTeam F1" loading="lazy"
+                                decoding="async" />
+                            <div class="project-card__body">
+                                <h4>SepphiTeam F1 - Simulador de Corridas e Gestão de Temporadas</h4>
+                                <p>Simulador em Java que modela pilotos, carros, corridas e a classificação de uma
+                                    temporada.</p>
+                                <ul class="chip-list">
+                                    <li>Java</li>
+                                    <li>Maven</li>
+                                </ul>
+                                <a class="button button--primary button--full"
+                                    href="https://github.com/RobertoSilvaDevFullStack/SepphiTeamF1.git" target="_blank"
+                                    rel="noopener noreferrer">Visitar Projeto</a>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <img src="assets/images/site-roberto.jpeg" alt="Kahoot Marketing" loading="lazy"
+                                decoding="async" />
+                            <div class="project-card__body">
+                                <h4>Kahoot Marketing - Quiz Interativo em Tempo Real</h4>
+                                <p>Quiz interativo para eventos e apresentações corporativas com sistema dual, WebSocket
+                                    e visualização dinâmica de dados.</p>
+                                <ul class="chip-list">
+                                    <li>React</li>
+                                    <li>TypeScript</li>
+                                    <li>Node.js</li>
+                                    <li>PostgreSQL</li>
+                                    <li>Railway</li>
+                                </ul>
+                                <a class="button button--primary button--full"
+                                    href="https://hotel-marketing-quiz-production.up.railway.app/" target="_blank"
+                                    rel="noopener noreferrer">Visitar Projeto</a>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <img src="assets/images/site-roberto.jpeg" alt="Calmaria Spa" loading="lazy"
+                                decoding="async" />
+                            <div class="project-card__body">
+                                <h4>Calmaria Spa - Experiência Wellness Completa</h4>
+                                <p>Site institucional e sistema de agendamento para spa com design relaxante, gestão
+                                    administrativa e autenticação segura.</p>
+                                <ul class="chip-list">
+                                    <li>HTML</li>
+                                    <li>CSS</li>
+                                    <li>JavaScript</li>
+                                    <li>React</li>
+                                    <li>MySQL</li>
+                                </ul>
+                                <a class="button button--primary button--full"
+                                    href="https://robertosilvadevfullstack.github.io/Projeto-Calmaria-Spa---Full-Stack/"
+                                    target="_blank" rel="noopener noreferrer">Visitar Projeto</a>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <img src="assets/images/site-elev.jpeg" alt="Elev Landing Page" loading="lazy"
+                                decoding="async" />
+                            <div class="project-card__body">
+                                <h4>Elev Landing Page - Conversão e Performance</h4>
+                                <p>Landing page moderna e otimizada com foco em conversão, performance ultra-rápida e
+                                    captura de leads integrada.</p>
+                                <ul class="chip-list">
+                                    <li>HTML</li>
+                                    <li>CSS</li>
+                                    <li>JavaScript</li>
+                                    <li>React</li>
+                                    <li>Vercel</li>
+                                </ul>
+                                <a class="button button--primary button--full" href="https://fernandaimobiliaria.com/"
+                                    target="_blank" rel="noopener noreferrer">Visitar Projeto</a>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <img src="assets/images/site-costar.jpeg" alt="Gerador de Prompt COSTAR" loading="lazy"
+                                decoding="async" />
+                            <div class="project-card__body">
+                                <h4>Gerador de Prompt COSTAR (FastAPI, Supabase, Multi-IA)</h4>
+                                <p>Sistema full-stack para criação e gestão de prompts estruturados, com autenticação
+                                    Supabase e múltiplos provedores de IA.</p>
+                                <ul class="chip-list">
+                                    <li>Python</li>
+                                    <li>FastAPI</li>
+                                    <li>Supabase</li>
+                                    <li>PostgreSQL</li>
+                                    <li>Docker</li>
+                                </ul>
+                                <a class="button button--primary button--full"
+                                    href="https://web-production-847de.up.railway.app/" target="_blank"
+                                    rel="noopener noreferrer">Visitar Projeto</a>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <img src="assets/images/site-roberto.jpeg" alt="Culturama Eventos" loading="lazy"
+                                decoding="async" />
+                            <div class="project-card__body">
+                                <h4>Culturama Eventos - Acesse todos os eventos da cidade</h4>
+                                <p>Projeto focado em masterizar CSS Grid com exemplos práticos, layouts responsivos e
+                                    técnicas avançadas de posicionamento.</p>
+                                <ul class="chip-list">
+                                    <li>HTML</li>
+                                    <li>CSS</li>
+                                    <li>Git</li>
+                                    <li>GitHub</li>
+                                    <li>Vercel</li>
+                                </ul>
+                                <a class="button button--primary button--full"
+                                    href="https://praticando-grid-css.vercel.app/" target="_blank"
+                                    rel="noopener noreferrer">Visitar Projeto</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--dark" id="blog">
+            <div class="container reveal" data-reveal>
+                <header class="section-header">
+                    <p class="eyebrow">Blog</p>
+                    <h2>Últimas do Blog</h2>
+                    <p class="section-lead">
+                        Compartilhando insights sobre desenvolvimento, tecnologia e carreira, agora apresentados em um
+                        formato estático e simples de manter.
+                    </p>
+                </header>
+
+                <div class="card-grid card-grid--four blog-grid">
+                    <article class="blog-card">
+                        <img src="assets/images/site-roberto.jpeg" alt="SepphiTeam F1" loading="lazy"
+                            decoding="async" />
+                        <div class="blog-card__body">
+                            <p class="blog-date">15 de outubro de 2026</p>
+                            <h3>Dos Boxes à Pista Virtual: Como Aplicamos POO no Simulador de F1</h3>
+                            <p>SepphiTeam F1 é um simulador de corridas em Java que reproduz disputas entre pilotos e
+                                gestão de temporadas. Ideal para estudar lógica de simulação, classes de domínio e
+                                testes.</p>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <img src="assets/images/site-roberto.jpeg" alt="Bastidores do meu portfólio" loading="lazy"
+                            decoding="async" />
+                        <div class="blog-card__body">
+                            <p class="blog-date">10 de setembro de 2026</p>
+                            <h3>Bastidores do Meu Portfólio: Uma Jornada Full-Stack</h3>
+                            <p>Descubra o processo completo de planejamento, desenvolvimento e evolução do meu portfólio
+                                pessoal, pensado para ir além de um currículo online.</p>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <img src="assets/images/site-janice.jpeg" alt="Comunicação eficaz" loading="lazy"
+                            decoding="async" />
+                        <div class="blog-card__body">
+                            <p class="blog-date">28 de novembro de 2026</p>
+                            <h3>Construindo uma Experiência Digital Focada em Comunicação Eficaz</h3>
+                            <p>Como estruturei e otimizei o site para oratória e comunicação corporativa, com foco em
+                                clareza, desempenho e apresentação profissional.</p>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <img src="assets/images/site-costar.jpeg" alt="Gerador de prompts COSTAR" loading="lazy"
+                            decoding="async" />
+                        <div class="blog-card__body">
+                            <p class="blog-date">4 de setembro de 2026</p>
+                            <h3>Como Criei um Gerador de Prompts COSTAR com FastAPI e Multi-AI</h3>
+                            <p>Sistema completo de geração de prompts COSTAR com múltiplos provedores de IA,
+                                autenticação Supabase, quotas e painel administrativo.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contato">
+            <div class="container reveal" data-reveal>
+                <header class="section-header section-header--center">
+                    <p class="eyebrow">Contato</p>
+                    <h2>Vamos trabalhar juntos?</h2>
+                    <p class="section-lead">
+                        Estou sempre aberto a novas oportunidades e colaborações. Se você tem um projeto em mente, ou
+                        apenas quer dizer olá, fique à vontade para me chamar.
+                    </p>
+                </header>
+
+                <div class="contact-layout">
+                    <aside class="contact-panel">
+                        <h3>Contato Direto</h3>
+                        <a class="contact-link" href="https://wa.me/5511910835843" target="_blank"
+                            rel="noopener noreferrer">
+                            <span aria-hidden="true">💬</span>
+                            WhatsApp: (11) 91083-5843
+                        </a>
+                        <a class="contact-link"
+                            href="https://github.com/RobertoSilvaDevFullStack/portfolio-profissional-dev-main"
+                            target="_blank" rel="noopener noreferrer">
+                            <span aria-hidden="true">⌂</span>
+                            GitHub do projeto
+                        </a>
+                        <a class="contact-link" href="#inicio">
+                            <span aria-hidden="true">↥</span>
+                            Voltar ao início
+                        </a>
+                        <p class="contact-note">
+                            Esta versão acadêmica mantém a experiência visual, mas o formulário é demonstrativo e não
+                            envia dados para backend.
+                        </p>
+                    </aside>
+
+                    <form class="contact-form" data-contact-form>
+                        <div class="field">
+                            <label for="name">Nome</label>
+                            <input id="name" name="name" type="text" placeholder="Seu nome completo" required />
+                        </div>
+                        <div class="field-grid">
+                            <div class="field">
+                                <label for="email">E-mail</label>
+                                <input id="email" name="email" type="email" placeholder="seu@email.com" required />
+                            </div>
+                            <div class="field">
+                                <label for="phone">Telefone</label>
+                                <input id="phone" name="phone" type="tel" placeholder="(XX) XXXXX-XXXX" required />
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="message">Mensagem</label>
+                            <textarea id="message" name="message" rows="6"
+                                placeholder="Descreva seu projeto ou sua ideia..." required></textarea>
+                        </div>
+                        <button class="button button--primary button--full" type="submit">Enviar Mensagem</button>
+                        <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <a class="floating-whatsapp" href="https://wa.me/5511910835843" target="_blank" rel="noopener noreferrer"
+        aria-label="Contato via WhatsApp">
+        <img src="assets/icons/whatsapp.svg" alt="WhatsApp" width="36" height="36" />
+    </a>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span data-current-year></span> Roberto Vicente da Silva. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
